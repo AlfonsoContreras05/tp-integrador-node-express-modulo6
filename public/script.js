@@ -102,4 +102,4 @@ themeToggle.addEventListener('click', () => {
 
 // Ejecuta la consulta al cargar la página y luego cada 10 segundos.
 refreshServerStatus();
-window.setInterval(refreshServerStatus, 10000);
+window.setInterval(refreshServerStatus, 30000);
