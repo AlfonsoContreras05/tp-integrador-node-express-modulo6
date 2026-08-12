@@ -14,7 +14,7 @@
     "alkemy",
     "modulo-6"
   ],
-  "author": "Estudiante Full Stack JavaScript",
+  "author": "Alfonso Contreras",
   "license": "ISC",
   "dependencies": {
     "dotenv": "^16.4.7",

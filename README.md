@@ -213,3 +213,11 @@ Esta entrega no implementa todavía base de datos, ORM ni JWT porque esos elemen
 ## 14. Reflexión técnica
 
 Existe una reflexión adicional en [`docs/reflexion-tecnica.md`](docs/reflexion-tecnica.md), donde se justifican las decisiones principales y la proyección de la arquitectura.
+
+---
+
+## Interfaz y recursos estáticos
+
+La portada utiliza únicamente HTML, CSS y JavaScript nativo dentro de `/public`, sin agregar dependencias al backend. Además de presentar visualmente el proyecto, `script.js` consume el endpoint `/status` para mostrar el estado real del servidor, la versión de Node.js y la hora de la última respuesta. También incorpora cambio de tema y copia rápida del endpoint como mejoras pequeñas de experiencia de usuario.
+
+Estas funciones son complementarias y no reemplazan los objetivos principales del módulo: servir contenido web desde Express, mantener una estructura modular y registrar accesos mediante archivos planos.
